@@ -1,0 +1,93 @@
+{
+  "skin_diseases": [
+    {
+      "label": "flea_allergy",
+      "title": "Flea Allergy Dermatitis (FAD)",
+      "description": "An intense allergic reaction to the saliva of fleas. For a sensitive dog, a single flea bite can trigger a cycle of severe itching, scratching, and skin inflammation, especially on the lower back and tail.",
+      "symptoms": [
+        "Intense, frantic scratching and chewing, especially at the hindquarters",
+        "Red, inflamed skin, particularly around the base of the tail",
+        "Hair loss from excessive scratching and biting",
+        "Small red bumps or scabs on the skin"
+      ],
+      "treatments": [
+        "Aggressive, year-round flea control (e.g., Simparica Trio, NexGard) is essential for prevention and treatment.",
+        "Your vet may prescribe medications like Apoquel or a Cytopoint injection for immediate relief from the itching.",
+        "A medicated bath with a soothing oatmeal or antiseptic shampoo can help calm inflamed skin."
+      ],
+      "homecare": [
+        "Treat all pets in the household for fleas, not just the allergic one.",
+        "Wash all bedding, carpets, and furniture thoroughly to eliminate flea eggs and larvae from the environment.",
+        "Consistent vacuuming is crucial."
+      ],
+      "note": "When to see a vet: As soon as you notice severe itching. FAD is very uncomfortable, and the constant scratching can quickly lead to secondary bacterial skin infections (hotspots) that require antibiotics."
+    },
+    {
+      "label": "hotspot",
+      "title": "Hotspots (Acute Moist Dermatitis)",
+      "description": "A hotspot is a raw, painful, and infected area of skin that appears suddenly and spreads rapidly. It's caused by a dog repeatedly licking, chewing, or scratching one spot due to an underlying irritant like a flea bite, allergy, or insect sting.",
+      "symptoms": [
+        "A distinct, moist, red, and raw-looking lesion",
+        "Rapid hair loss over the specific area",
+        "The spot is very painful to the touch and may ooze pus",
+        "Can appear and grow in size very quickly (within hours)"
+      ],
+      "treatments": [
+        "Gently clip the hair around the area to let it air out and dry.",
+        "Clean the area daily with a vet-approved antiseptic wash (like chlorhexidine).",
+        "Your vet will likely prescribe a topical spray or cream (often with an antibiotic and steroid) to fight infection and stop the itch.",
+        "An E-collar (cone) is essential to prevent licking."
+      ],
+      "homecare": [
+        "You MUST prevent your dog from licking or scratching the spot; use an E-collar.",
+        "Keep the area clean and dry as it heals.",
+        "Try to identify and remove the underlying cause (e.g., check for fleas, moisture, etc.)."
+      ],
+      "note": "When to see a vet: Immediately. Hotspots are extremely painful and can spread from the size of a coin to the size of a dinner plate in a single day. They almost always require veterinary prescription medication to heal properly."
+    },
+    {
+      "label": "mange",
+      "title": "Mange (Demodicosis)",
+      "description": "Caused by tiny mites that live in hair follicles. An outbreak (demodicosis) usually happens in young dogs or those with a compromised immune system, leading to patchy hair loss.",
+      "symptoms": [
+        "Patchy hair loss, often starting around the eyes, muzzle, and face",
+        "Scaly skin or red bumps in the bald patches",
+        "Is not typically itchy unless a secondary bacterial infection is present",
+        "Can sometimes have a musty odor"
+      ],
+      "treatments": [
+        "Medicated baths with a benzoyl peroxide shampoo can help flush out the hair follicles.",
+        "Your vet will prescribe a specific anti-parasitic medication (often an oral tablet like Simparica or NexGard, which are also flea/tick pills).",
+        "Antibiotics are needed if a secondary skin infection develops."
+      ],
+      "homecare": [
+        "Feed a high-quality, nutritious diet to support the immune system.",
+        "Maintain a clean and low-stress environment.",
+        "Follow your vet's treatment plan exactly, as it can take months to resolve."
+      ],
+      "note": "When to see a vet: For any unexplained hair loss. Mange requires a specific diagnosis and prescription medication, as over-the-counter remedies are not effective and can be unsafe."
+    },
+    {
+      "label": "ringworm",
+      "title": "Ringworm",
+      "description": "Despite the name, ringworm is a contagious fungal infection, not a worm. It typically causes circular patches of hair loss with scaly, red skin.",
+      "symptoms": [
+        "Distinct circular patches of hair loss",
+        "Scaly, crusty, or red skin in the center of the patches",
+        "Brittle hair or claws near the lesion",
+        "Patches may or may not be itchy"
+      ],
+      "treatments": [
+        "Apply topical antifungal creams like Miconazole or Clotrimazole to the spots.",
+        "Bathe twice a week with a medicated antifungal shampoo (e.g., ketoconazole).",
+        "Severe cases require oral antifungal medication prescribed by a vet."
+      ],
+      "homecare": [
+        "Isolate the infected pet to prevent spread to other animals and people.",
+        "Wear gloves when handling and wash hands thoroughly.",
+        "Disinfect bedding, furniture, and grooming tools with a diluted bleach solution (1:10) or antifungal disinfectant."
+      ],
+      "note": "When to see a vet: Immediately. Ringworm is highly contagious to humans (especially children) and other pets. A vet needs to confirm the diagnosis and guide the treatment and decontamination process."
+    }
+  ]
+}
